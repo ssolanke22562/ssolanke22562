@@ -587,6 +587,12 @@ def fetch_github_data(config: dict[str, Any]) -> dict[str, Any]:
             top_langs = [{"name": "Code", "bytes": 1, "pct": 100.0, "color": TANGERINE}]
 
         cal = user["contributionsCollection"]["contributionCalendar"]
+        if cal.get("totalContributions", 0) == 0:
+            print(
+                f"[render] Warning: GitHub returned 0 contributions for {username}. "
+                "If your GitHub profile is set to private ('Make profile private and hide activity'), "
+                "disable that setting or add a GH_PAT secret (read:user, repo) to the workflow."
+            )
         raw_weeks = cal["weeks"][-53:]
         days: list[dict[str, Any]] = []
         for w in raw_weeks:
@@ -1861,8 +1867,8 @@ def render_tetris(data: dict[str, Any], fonts: FontManager) -> str:
             f'</g>'
         )
 
-    # Busiest day tooltip
-    if busiest_pos:
+    # Busiest day tooltip (only when there are contributions > 0)
+    if busiest_pos and busiest_pos[2] > 0:
         bx, by, bcnt, bdate = busiest_pos
         b_fmt = dt.date.fromisoformat(bdate).strftime("%b %d")
         tip_txt = f"Peak: {bcnt} on {b_fmt}"
