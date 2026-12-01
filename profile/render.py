@@ -1742,7 +1742,7 @@ def render_tetris(data: dict[str, Any], fonts: FontManager) -> str:
           4% {{ opacity: 1; transform: translateY(3px); }}
           7% {{ opacity: 1; transform: translateY(0px); }}
           78% {{ opacity: 1; transform: translateY(0px) scale(1); }}
-          86% {{ opacity: 1; transform: translateY(0px) scale(1.18); }}
+          86% {{ opacity: 1; transform: translateY(0px) scale(1.10); }}
           92%, 100% {{ opacity: 0; transform: translateY(0px) scale(0.15); }}
         }}
         .t-col {{
@@ -1894,7 +1894,8 @@ def render_activity_ribbon(data: dict[str, Any], fonts: FontManager) -> str:
     if not last60:
         last60 = [{"date": "2026-12-01", "count": 1}] * 60
 
-    max_c = max(max(d["count"] for d in last60), 1)
+    raw_max_c = max(d["count"] for d in last60)
+    max_c = max(raw_max_c, 1)
     peak_idx = max(range(len(last60)), key=lambda i: last60[i]["count"])
     peak_day = last60[peak_idx]
 
@@ -1923,11 +1924,15 @@ def render_activity_ribbon(data: dict[str, Any], fonts: FontManager) -> str:
 
     # Header
     p_fmt = dt.date.fromisoformat(peak_day["date"]).strftime("%b %d")
+    peak_pill = (
+        f'<rect x="1062" y="24" width="178" height="26" rx="13" fill="{SURFACE}" stroke="{BUTTER}" stroke-width="1"/>'
+        + card.text(1151, 41, f"Peak: {peak_day['count']} on {p_fmt}", font_key="fragment-400", size=12, fill=BUTTER, anchor="middle")
+        if raw_max_c > 0 else ""
+    )
     card.add(
         card.text(42, 42, "Contribution Activity", font_key="bricolage-700", size=22, fill=TEXT)
         + card.text(280, 41, "· Last 60 days · 3D extruded ribbon", font_key="fragment-400", size=13, fill=MUTED)
-        + f'<rect x="1062" y="24" width="178" height="26" rx="13" fill="{SURFACE}" stroke="{BUTTER}" stroke-width="1"/>'
-        + card.text(1151, 41, f"Peak: {peak_day['count']} on {p_fmt}", font_key="fragment-400", size=12, fill=BUTTER, anchor="middle")
+        + peak_pill
     )
 
     # Isometric projection helpers
@@ -1987,18 +1992,23 @@ def render_activity_ribbon(data: dict[str, Any], fonts: FontManager) -> str:
             f'</g>'
         )
 
-    # Peak tag right on the peak vertex
+    # Peak tag right on the peak vertex (only when max > 0)
     pk_x, pk_y = front_top_pts[peak_idx]
+    peak_pin = ""
+    if raw_max_c > 0:
+        peak_pin = (
+            f'<line x1="{pk_x:.1f}" y1="{pk_y:.1f}" x2="{pk_x:.1f}" y2="{pk_y - 22:.1f}" stroke="{BUTTER}" stroke-width="1.5"/>'
+            f'<circle cx="{pk_x:.1f}" cy="{pk_y:.1f}" r="4.5" fill="{BUTTER}" stroke="{BG}" stroke-width="1.5"/>'
+            f'<rect x="{pk_x - 32:.1f}" y="{pk_y - 42:.1f}" width="64" height="20" rx="6" fill="{SURFACE_2}" stroke="{BUTTER}" stroke-width="1"/>'
+            + card.text(pk_x, pk_y - 28, f"{peak_day['count']} max", font_key="fragment-400", size=11, fill=BUTTER, anchor="middle")
+        )
     card.add(
         f'<g class="{ribbon_cls}">'
         f'<polygon points="{front_pts_str}" fill="url(#ribbon-front)"/>'
         f'{"".join(roof_quads)}'
         f'<path d="{ridge_path}" fill="none" stroke="{BUTTER}" stroke-width="2"/>'
         f'{motion_el}'
-        f'<line x1="{pk_x:.1f}" y1="{pk_y:.1f}" x2="{pk_x:.1f}" y2="{pk_y - 22:.1f}" stroke="{BUTTER}" stroke-width="1.5"/>'
-        f'<circle cx="{pk_x:.1f}" cy="{pk_y:.1f}" r="4.5" fill="{BUTTER}" stroke="{BG}" stroke-width="1.5"/>'
-        f'<rect x="{pk_x - 32:.1f}" y="{pk_y - 42:.1f}" width="64" height="20" rx="6" fill="{SURFACE_2}" stroke="{BUTTER}" stroke-width="1"/>'
-        + card.text(pk_x, pk_y - 28, f"{peak_day['count']} max", font_key="fragment-400", size=11, fill=BUTTER, anchor="middle")
+        f'{peak_pin}'
         + "</g>"
     )
 
