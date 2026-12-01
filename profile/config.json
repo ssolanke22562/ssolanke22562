@@ -1,0 +1,261 @@
+{
+  "username": "ssolanke22562",
+  "name": "Sarthak Raju Solanke",
+  "roles": [
+    "AI & Agentic Engineer",
+    "Smart IoT Engineer",
+    "MERN Stack Web Developer",
+    "Competitive Coder"
+  ],
+  "status": "building",
+  "location": "Kopargaon, India",
+  "college": "Sanjivani College of Engineering · 3rd Year B.Tech CS",
+  "learning": "3rd Year B.Tech CS · AI Agents, Hybrid RAG & Embedded IoT",
+  "top_skills": [
+    "Google Gemini API",
+    "MCP & RAG",
+    "MERN Stack",
+    "ESP32 & Raspberry Pi",
+    "C++ & Python",
+    "FAISS & Supabase"
+  ],
+  "header_orbit_icons": [
+    "python",
+    "cplusplus",
+    "react",
+    "nodedotjs",
+    "mongodb",
+    "raspberrypi",
+    "espressif",
+    "googlegemini"
+  ],
+  "about_qa": [
+    {
+      "side": "left",
+      "text": "Hey Sarthak! What kind of AI & hardware systems do you build?"
+    },
+    {
+      "side": "right",
+      "text": "Agentic LLM workflows, Hybrid RAG pipelines, and ESP32/RPi assistive IoT."
+    },
+    {
+      "side": "left",
+      "text": "What is your go-to stack for full-stack apps?"
+    },
+    {
+      "side": "right",
+      "text": "MERN (MongoDB, Express, React, Node.js) with Supabase, MySQL, and Gemini API."
+    },
+    {
+      "side": "left",
+      "text": "Any hackathon or coding milestones you're proud of?"
+    },
+    {
+      "side": "right",
+      "text": "Top-10 national finish at HackIndia Spark-12 and 5-star HackerRank ratings!"
+    },
+    {
+      "side": "left",
+      "text": "What are you focusing on right now in your 3rd year?"
+    },
+    {
+      "side": "right",
+      "text": "Scaling MCP agents, FAISS retrieval, and real-world IoT prototypes."
+    }
+  ],
+  "tech_rings": [
+    {
+      "title": "AI, AGENTS & CORE",
+      "color": "#FF8A3D",
+      "items": [
+        "python",
+        "cplusplus",
+        "openjdk",
+        "javascript",
+        "typescript",
+        "googlegemini",
+        "anthropic",
+        "openai",
+        "huggingface",
+        "langchain",
+        "numpy",
+        "pandas"
+      ]
+    },
+    {
+      "title": "MERN & FULL-STACK",
+      "color": "#FFD45C",
+      "items": [
+        "mongodb",
+        "express",
+        "react",
+        "nodedotjs",
+        "nextdotjs",
+        "tailwindcss",
+        "vite",
+        "html5",
+        "css",
+        "fastapi",
+        "redux",
+        "postman"
+      ]
+    },
+    {
+      "title": "IOT, DATA & CLOUD",
+      "color": "#8FD694",
+      "items": [
+        "raspberrypi",
+        "espressif",
+        "arduino",
+        "supabase",
+        "mysql",
+        "postgresql",
+        "docker",
+        "git",
+        "github",
+        "linux",
+        "vercel",
+        "githubactions"
+      ]
+    }
+  ],
+  "cp_platforms": [
+    {
+      "name": "LeetCode",
+      "icon": "leetcode",
+      "color": "#FF8A3D",
+      "metric": "wth_smith",
+      "metric_label": "LeetCode Profile",
+      "rank_line": "C++ · Python · DSA Practice",
+      "progress": 0.65,
+      "url": "https://leetcode.com/u/wth_smith/"
+    },
+    {
+      "name": "CodeChef",
+      "icon": "codechef",
+      "color": "#FF9EB1",
+      "metric": "DSA",
+      "metric_label": "Competitive Contests",
+      "rank_line": "Add handle & rating in config.json",
+      "progress": 0.50,
+      "url": "https://www.codechef.com/"
+    },
+    {
+      "name": "GeeksforGeeks",
+      "icon": "geeksforgeeks",
+      "color": "#8FD694",
+      "metric": "C++ / Java",
+      "metric_label": "Algorithms & SQL",
+      "rank_line": "Add GFG stats in config.json",
+      "progress": 0.55,
+      "url": "https://www.geeksforgeeks.org/"
+    },
+    {
+      "name": "HackerRank",
+      "icon": "hackerrank",
+      "color": "#FFD45C",
+      "metric": "5★",
+      "metric_label": "Verified 5-Star Ratings",
+      "rank_line": "C++ · Python · Java · SQL · 5★",
+      "progress": 0.90,
+      "url": "https://www.hackerrank.com/profile/sarthaksolanke71"
+    }
+  ],
+  "projects": [
+    {
+      "name": "VisionStick AI",
+      "url": "https://github.com/ssolanke22562?tab=repositories",
+      "visibility": "IoT + AI",
+      "color": "#FF8A3D",
+      "description": "Assistive walking stick with Raspberry Pi webcam detection, TTS alerts, ESP32 ultrasonic haptics, and GPS.",
+      "language": "Python",
+      "tech": ["raspberrypi", "espressif", "python", "opencv"],
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "SecondSelf",
+      "url": "https://github.com/ssolanke22562?tab=repositories",
+      "visibility": "Hybrid RAG",
+      "color": "#FF9EB1",
+      "description": "AI personal knowledge base with multimodal ingestion, PARA classification, FAISS store, and Hybrid RAG.",
+      "language": "Python",
+      "tech": ["python", "googlegemini", "langchain", "huggingface"],
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Chief of Staff",
+      "url": "https://github.com/ssolanke22562/Chief_of_Staff",
+      "visibility": "Public",
+      "color": "#8FD694",
+      "description": "Autonomous email triage agent connecting to Gmail via MCP to classify threads by urgency and priority.",
+      "language": "JavaScript",
+      "tech": ["nodedotjs", "gmail", "googlegemini", "javascript"],
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Nexus AI",
+      "url": "https://github.com/ssolanke22562?tab=repositories",
+      "visibility": "MERN + AI",
+      "color": "#FFD45C",
+      "description": "MERN educational platform turning C++ code and prompts into step-by-step execution animations and diagrams.",
+      "language": "TypeScript",
+      "tech": ["mongodb", "express", "react", "nodedotjs"],
+      "stars": 0,
+      "forks": 0
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/ssolanke22562",
+      "accent": "#FF8A3D"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/sarthak-solanke-7435a1328/",
+      "accent": "#FFD45C"
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "icon": "portfolio",
+      "url": "https://sarthak-portfolio-inky.vercel.app/",
+      "accent": "#8FD694"
+    },
+    {
+      "id": "leetcode",
+      "label": "LeetCode",
+      "icon": "leetcode",
+      "url": "https://leetcode.com/u/wth_smith/",
+      "accent": "#FF8A3D"
+    },
+    {
+      "id": "hackerrank",
+      "label": "HackerRank",
+      "icon": "hackerrank",
+      "url": "https://www.hackerrank.com/profile/sarthaksolanke71",
+      "accent": "#FFD45C"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/_whoissmith/",
+      "accent": "#FF9EB1"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:sarthaksolanke71@gmail.com",
+      "accent": "#8FD694"
+    }
+  ]
+}

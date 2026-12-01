@@ -1,86 +1,68 @@
-<div align="center">
+<p align="center">
+  <img src="profile/cards/01-header.svg" width="100%" alt="Sarthak Raju Solanke - Profile Header" />
+</p>
 
-<h1>Hi 👋, I'm Sarthak Raju Solanke</h1>
-<h3>Computer Engineering Student @ Sanjivani | Java, Python, C++ | Building AI & Social Impact Projects</h3>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ssolanke22562&color=FF8A3D&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmFtZXkyOGY3Y3NqZW9wOHk0c3prYTY3dDlpMmRtaHd5b3oyeGtqbCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/bGgsc5mWoryfgKBx1u/giphy.gif" alt="Coding Vibe" width="600" style="border-radius: 10px;" />
+<p align="center">
+  <img src="profile/cards/02-about.svg" width="100%" alt="About Sarthak" />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="profile/cards/03-tech-stack.svg" width="100%" alt="Tech Stack 3D Orbits" />
+</p>
 
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=ssolanke22562&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="Trophies" />
-</a>
+<p align="center">
+  <img src="profile/cards/04a-stats.svg" width="49%" alt="GitHub Stats" />
+  <img src="profile/cards/04b-languages.svg" width="49%" alt="Most Used Languages" />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="profile/cards/05-streak.svg" width="100%" alt="Contribution Streak" />
+</p>
 
-<a href="https://linkedin.com/in/sarthak-solanke" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://www.hackerrank.com/profile/sarthaksolanke71" target="_blank"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
-<a href="https://leetcode.com/u/wth_smith/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="https://www.instagram.com/_whoissmith/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<p align="center">
+  <img src="profile/cards/06-tetris.svg" width="100%" alt="Contribution Tetris" />
+</p>
 
-</div>
+<p align="center">
+  <img src="profile/cards/07-activity.svg" width="100%" alt="Contribution Activity 3D Ribbon" />
+</p>
 
----
+<p align="center">
+  <img src="profile/cards/08-trophies.svg" width="100%" alt="Trophy Cabinet" />
+</p>
 
-### 👨‍💻 About Me
+<p align="center">
+  <img src="profile/cards/09-achievements.svg" width="100%" alt="GitHub Achievements" />
+</p>
 
-- 🔭 I’m currently working on **Email Triage**
-- 🌱 I’m currently learning **Data Science, AIML**, and integrating **LLM APIs** into web applications.
-- 🧠 Highly focused on mastering **Data Structures & Algorithms** and writing optimized code.
-- 👨‍💻 All of my projects are available at [my portfolio/repos](https://github.com/ssolanke22562)
-- 💬 Ask me about **Web Development & AI**
-- 📫 How to reach me: **sarthaksolanke71@gmail.com**
-- ⚡ Fun fact: **I just like to listen to Phonk/Funk music while coding and building** 🎧
+<p align="center">
+  <img src="profile/cards/10-cp.svg" width="100%" alt="Competitive Programming" />
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/ssolanke22562?tab=repositories"><img src="profile/cards/11a-project-1.svg" width="49%" alt="VisionStick AI" /></a>
+  <a href="https://github.com/ssolanke22562?tab=repositories"><img src="profile/cards/11b-project-2.svg" width="49%" alt="SecondSelf" /></a>
+</p>
 
-### 🛠️ Languages and Tools
+<p align="center">
+  <a href="https://github.com/ssolanke22562/Chief_of_Staff"><img src="profile/cards/11c-project-3.svg" width="49%" alt="Chief of Staff" /></a>
+  <a href="https://github.com/ssolanke22562?tab=repositories"><img src="profile/cards/11d-project-4.svg" width="49%" alt="Nexus AI" /></a>
+</p>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-</div>
+<p align="center">
+  <a href="https://github.com/ssolanke22562"><img src="profile/cards/12a-btn-github.svg" width="13.4%" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/sarthak-solanke-7435a1328/"><img src="profile/cards/12b-btn-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
+  <a href="https://sarthak-portfolio-inky.vercel.app/"><img src="profile/cards/12c-btn-portfolio.svg" width="13.4%" alt="Portfolio" /></a>
+  <a href="https://leetcode.com/u/wth_smith/"><img src="profile/cards/12d-btn-leetcode.svg" width="13.4%" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/profile/sarthaksolanke71"><img src="profile/cards/12e-btn-hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
+  <a href="https://www.instagram.com/_whoissmith/"><img src="profile/cards/12f-btn-instagram.svg" width="13.4%" alt="Instagram" /></a>
+  <a href="mailto:sarthaksolanke71@gmail.com"><img src="profile/cards/12g-btn-email.svg" width="13.4%" alt="Email" /></a>
+</p>
 
----
-
-### 📊 GitHub Stats & Contributions
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ssolanke22562&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ssolanke22562&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ssolanke22562&show_icons=true&locale=en&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="60%" />
-</div>
-
-<br/>
-
-<!-- GITHUB CONTRIBUTION SNAKE ANIMATION -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssolanke22562/ssolanke22562/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ssolanke22562/ssolanke22562/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ssolanke22562/ssolanke22562/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ssolanke22562&label=Profile%20Views&color=0e75b6&style=flat-square" alt="ssolanke22562 views" />
-</div>
+<p align="center">
+  <img src="profile/cards/12-footer.svg" width="100%" alt="Footer" />
+</p>
